@@ -1,0 +1,95 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+nav {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px 50px;
+	background-color: #f8f8f8;
+}
+
+nav ul {
+	display: flex;
+	list-style: none;
+}
+
+nav ul li {
+	margin-left: 20px;
+}
+
+#hero {
+	height: 80vh;
+	background-image: url('https://i.pinimg.com/1200x/79/f3/d4/79f3d4e522788861b185a8c2dc39f64b.jpg');
+	background-size: cover;
+	background-position: center;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+
+	color: white;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+section {
+	padding: 60px 50px ; /* buat kasih ruang napas atas bawah kanan kiri */	
+}
+
+section h3 {
+	text-align: center;
+	font-size: 30px;
+	margin-bottom: 40px; /* buat kasih jarak ke bawah*/
+}
+
+.menu-container {
+	display: flex; /* Bikin kartu berjejer*/
+	justify-content: center; /* posisikan kartu di tengah */
+	gap: 20px;
+	flex-wrap: wrap; /* kalo ga cukup, bakal turun ke bawah*/
+}
+
+.menu-card {
+	width: 250px;
+	text-align: center;
+	box-shadow: 0 40px 8px rgba(0, 0, 0, 0.1);
+}
+.menu-card img {
+	width: 100%; /* bikin gambar menuhin layar kartu */
+	height: 200px;
+	object-fit: cover; /*biar gambar ga gepeng*/
+}
+
+.menu-card h4, .menu-card p {
+	padding: 10px;
+}
+
+.contact-container {
+	display: flex;
+	gap: 40px;
+	align-items: center;
+}
+
+.contact-info {
+	flex: 1; /* ambil 1 bagian ruang */
+}
+
+.map {
+	flex: 1;
+}
+
+.map iframe {
+	width: 100%;
+	border-radius: 10px;
+}
+
+footer {
+	text-align: center;
+	padding: 20px;
+	background-color: #333;
+	color: white;
+}
